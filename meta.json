@@ -1,0 +1,21 @@
+{
+  "repo": "autodesk-fusion-360-full-setup",
+  "product": "Autodesk Fusion 360 Full",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://mylunora.art",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "autodesk-fusion-360-full",
+    "autodesk-fusion-360-full-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Autodesk Fusion 360 Full Setup"
+}
